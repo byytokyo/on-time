@@ -46,3 +46,20 @@
 - Adição da file cmd_terminal.json para comandos futuros.
 - Alteração na file log_criado.json.
 - File comandos.json deletada
+
+## 2026/12/05
+### added
+
+- Exclusão da pasta "teste".
+- Exclusão na maior parte das informações dentro da file log_criado.json.
+- Logs e contas excluídas.
+- File input.py excluída.
+- terminal.py modificado.
+- Nome do projeto modificado. Antes: CLI. Agora: On-Time.
+- files com funções para login excluídas.
+- Pasta para contas do projeto excluída.
+- file __init__.py excluída.
+- file cmd_terminal.json teve modificação em seu nome, sendo o nome atual para shell-user.json.
+- vídeo introdu-github excluído.
+- Novo __init__.py criado.
+- Visual novo do terminal pronto.

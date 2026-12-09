@@ -1,3 +1,9 @@
+
+
+def comandos_lista():
+    print("Comandos disponíveis:")
+
+"""
 def prompts():
     print("Comandos disponíveis:")
     print("1. help - Exibe a lista de comandos disponíveis.")
@@ -6,3 +12,4 @@ def prompts():
     print("4. version - Exibe a versão atual do programa.")
     print("5. about - Exibe informações sobre o programa.")
 
+"""

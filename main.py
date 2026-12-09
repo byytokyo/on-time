@@ -1,4 +1,4 @@
-from terminal.input import input_entrar
+from terminal.visual import terminal
 
 if __name__ == "__main__":
-    input_entrar()
+    terminal.OnTime().run()
